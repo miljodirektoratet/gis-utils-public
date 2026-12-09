@@ -10,6 +10,10 @@ updates:
     directory: "/"
     rebase-strategy: auto
     target-branch: main
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action/*"
     schedule:
       interval: "weekly"
 
