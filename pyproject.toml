@@ -35,7 +35,7 @@ dependencies = [
 dev = [
   # DevOps
   "pytest==9.2.0",
-  "ruff==0.17.6",
+  "ruff==0.17.8",
   "ipykernel==7.4.0",
   "deptry>=0.25.1",
   "mypy>=2.3.0",
@@ -56,7 +56,7 @@ dev = [
   "isodate==0.7.2",
   # Database
   "psycopg2==2.9.13",
-  "pymssql==2.4.6",
+  "pymssql==2.4.8",
 ]
 
 pytorch = [
